@@ -1,11 +1,12 @@
 
 
 import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.Scanner;
 
 public class Saludo {
-    static void main() {
+    static void main() throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         String[] v = br.readLine().split(" ");
         int n = Integer.parseInt(v[0]);
@@ -15,7 +16,7 @@ public class Saludo {
             if (k == 0){
                 System.out.println("Hola OICV");
             }else {
-                String[] nombre = br.readLine();
+                String nombre = br.readLine();
                 System.out.println("Hola "+nombre);
             }
         }
