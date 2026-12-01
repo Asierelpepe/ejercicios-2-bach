@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.Scanner;
 
-public class Primo {
+public class Primos {
     static void main() {
         Scanner primo = new Scanner(System.in);
         int n = 0;
