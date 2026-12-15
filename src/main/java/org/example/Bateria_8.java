@@ -6,6 +6,7 @@ import java.util.Scanner;
 public class Bateria_8 {
     static void main() {
         int v[] = {2,6,3,9};
+        System.out.println("Vector original : "+Arrays.toString(v));
         Scanner netan = new Scanner(System.in);
         System.out.println("Introduce un número: ");
         int n = netan.nextInt();
