@@ -14,6 +14,8 @@ public class Bateria_10 {
             System.out.println("Introduce la palabra de la posición "+i+": ");
             v[i] = netan.nextLine();
         }
-        System.out.println(Arrays.toString(v));
+        System.out.println("Elige una letra: ");
+        char letrita = netan.nextLine();
+
     }
 }
